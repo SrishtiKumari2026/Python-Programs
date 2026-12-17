@@ -22,7 +22,7 @@ A simple, command-line interface (CLI) calculator built with Python that perform
 
 2. **Navigate to the project directory:**
    ```bash
-   cd your-repo-name
+   cd Python-Programs
    ```
 
 3. **Run the calculator:**
